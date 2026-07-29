@@ -1,0 +1,58 @@
+# Packaged application and runtime bundle
+backend/
+*.exe
+*.dll
+*.pyd
+
+# Python build, cache, and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+build_vendor/
+*.spec
+
+# Visual Studio / .NET build outputs
+.vs/
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+*.pdb
+*.user
+*.suo
+
+# Node dependencies and generated files
+node_modules/
+*.inspect.ndjson
+
+# Local measurement data and generated reports
+*.tdms
+*.csv
+*.pptx
+IV Reports/
+output/
+outputs/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+Thumbs.db
+.DS_Store
+
+# Environment files, credentials, and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.*
