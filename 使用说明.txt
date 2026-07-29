@@ -1,0 +1,36 @@
+NI 4139 IV 对比报告工具
+========================
+
+用途
+----
+把包含 NI SMU Sweep 数据的文件夹或多个 .tdms 文件拖入窗口，自动生成：
+1. 可编辑的 PowerPoint IV 曲线对比报告（.pptx）
+2. 曲线数据汇总（.csv）
+
+使用方法
+--------
+1. 解压整个软件包；不要只复制单个 EXE，需保留旁边的 backend 文件夹。
+2. 双击“IV曲线对比报告工具.exe”，无需安装 Python。
+3. 把一个或多个文件夹 / .tdms 文件拖到窗口中央。
+4. 确认报告名称和输出文件夹。
+5. 点击“生成对比报告”。
+
+也可以直接把文件夹或 TDMS 文件拖到“IV曲线对比报告工具.exe”图标上，程序会自动加入这些文件。
+
+数据要求
+--------
+- TDMS 中需包含 Sweep 电压与电流通道。
+- 同一次对比的文件需要具有相同的电压范围、点数和步进。
+- 0.2 V 步进会自动校正为名义电压刻度。
+- 每页最多显示 5 条曲线；超过 5 条时自动分页。
+
+运行要求
+--------
+本工具使用 Codex Desktop 随附的 PowerPoint 生成组件，因此本机需保留 Codex Desktop。
+如运行时提示找不到 Node.js 或 PowerPoint 生成组件，可设置：
+- IV_REPORT_NODE：node.exe 的完整路径
+- IV_REPORT_ARTIFACT_TOOL：@oai/artifact-tool 包目录
+
+日志
+----
+%LOCALAPPDATA%\IVReportTool\app.log
